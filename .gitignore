@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+UsersyurakAppDataLocalgoit-de-hw-05kafka-data/
+kafka-data/
