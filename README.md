@@ -49,13 +49,3 @@ docker compose down
 ```powershell
 docker compose down -v
 ```
-
-## Архів для здачі
-
-Зупиніть скрипти, після чого створіть ZIP у PowerShell із кореня проєкту:
-
-```powershell
-Compress-Archive -Path create_topics.py,sensor_producer.py,alert_processor.py,alerts_consumer.py,config.py,requirements.txt,README.md,docker-compose.yml,.env.example -DestinationPath ..\ДЗ5_Кройтор_Юрій.zip -Force
-```
-
-Архів буде створено поруч із папкою `goit-de-hw-05`. Файл `.env` із локальними налаштуваннями та Docker-дані до архіву не включаються.
